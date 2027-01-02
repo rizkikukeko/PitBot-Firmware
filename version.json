@@ -1,6 +1,6 @@
 {
   "target": "pitbot-esp32c3",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "url": "https://github.com/rizkikukeko/PitBot-Firmware/releases/download/v1.0.2/gauge_obd.ino.bin",
-  "sha256": "e1463cc4fb3e7116e145ffdb37331a21a4f0b770aec2c16793023c42e57a7917"
+  "sha256": "7d2b44562f11a3ede71b75cccc668870ec97bac41385fe6ce29146ac655460ac"
 }
